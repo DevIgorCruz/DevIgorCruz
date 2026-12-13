@@ -11,7 +11,7 @@
 
 I'm a Brazilian developer focused on learning back-end development through practical projects.
 
-- 📚 Studying software development
+- 🎓 Systems Analysis and Development student
 - 🤖 Building Discord bots and automation systems
 - ⚙️ Interested in APIs and databases
 - 🚀 Always learning and improving
